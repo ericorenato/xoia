@@ -1,0 +1,25 @@
+{
+  "name": "@ericoautonex/xoia",
+  "version": "1.0.0",
+  "description": "XOIA Framework — AI agent orchestration for marketing agencies",
+  "type": "module",
+  "bin": {
+    "xoia": "bin/xoia.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/"
+  ],
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "chalk": "^5.4.0",
+    "fs-extra": "^11.3.0",
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["xoia", "ai-agents", "claude-code", "marketing", "framework"],
+  "license": "MIT"
+}
